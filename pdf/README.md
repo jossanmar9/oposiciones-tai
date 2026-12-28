@@ -2,8 +2,8 @@
 
 | Volumen | Estado |
 | --- | --- |
-| [TAI_Bloque_01.pdf](TAI_Bloque_01.pdf) | Disponible: 72 páginas, 9 temas (segunda edición ampliada) |
-| [TAI_Bloque_02.pdf](TAI_Bloque_02.pdf) | Disponible: 58 páginas, 6 temas |
+| [TAI_Bloque_01.pdf](TAI_Bloque_01.pdf) | Disponible: 114 páginas, 9 temas (tercera edición ampliada) |
+| [TAI_Bloque_02.pdf](TAI_Bloque_02.pdf) | Disponible: 81 páginas, 6 temas (segunda edición ampliada) |
 | TAI_Bloque_03.pdf | Pendiente |
 | TAI_Bloque_04.pdf | Pendiente |
 | TAI_Temario_Completo.pdf | Pendiente |
@@ -28,4 +28,4 @@ pip install -r requirements.txt
 python3 scripts/build_pdf.py --bloque 1
 ```
 
-La opción `--bloque 1` genera el bloque de forma independiente. Cuando estén desarrollados los 34 temas, ejecuta `python3 scripts/build_pdf.py` para compilar los cinco volúmenes. La fuente de cada capítulo es Markdown; los PDF incluyen portada, índice navegable, marcadores y paginación.
+La opción `--bloque 1` genera el bloque de forma independiente. Cuando estén desarrollados los 34 temas, ejecuta `python3 scripts/build_pdf.py` para compilar los cinco volúmenes. La fuente de cada capítulo es Markdown; los PDF incluyen portada, índice navegable por capítulos y apartados, marcadores, texto justificado y paginación.

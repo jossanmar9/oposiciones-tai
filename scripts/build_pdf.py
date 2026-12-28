@@ -9,7 +9,7 @@ from pathlib import Path
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
-from reportlab.lib.enums import TA_LEFT
+from reportlab.lib.enums import TA_LEFT, TA_JUSTIFY
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
@@ -35,19 +35,23 @@ pdfmetrics.registerFontFamily("Study", normal="Study", bold="Study-Bold",
                               italic="Study-Italic", boldItalic="Study-BoldItalic")
 
 STYLE = {
-    "body": ParagraphStyle("Body", fontName="Study", fontSize=10.2, leading=14,
-                           textColor=colors.HexColor("#253443"), spaceAfter=6),
-    "chapter": ParagraphStyle("Chapter", fontName="Study-Bold", fontSize=21, leading=27,
+    "body": ParagraphStyle("Body", fontName="Study", fontSize=10.6, leading=14.9,
+                           textColor=colors.HexColor("#253443"), spaceAfter=6,
+                           alignment=TA_JUSTIFY, allowWidows=0, allowOrphans=0),
+    "chapter": ParagraphStyle("Chapter", fontName="Study-Bold", fontSize=22, leading=28,
                               textColor=NAVY, spaceAfter=16, keepWithNext=True),
-    "h2": ParagraphStyle("H2", fontName="Study-Bold", fontSize=14, leading=18,
+    "h2": ParagraphStyle("H2", fontName="Study-Bold", fontSize=14, leading=19,
                          textColor=TEAL, spaceBefore=12, spaceAfter=7, keepWithNext=True),
-    "h3": ParagraphStyle("H3", fontName="Study-Bold", fontSize=11.5, leading=15,
+    "h3": ParagraphStyle("H3", fontName="Study-Bold", fontSize=11.5, leading=16,
                          textColor=NAVY, spaceBefore=9, spaceAfter=5, keepWithNext=True),
+    "source": ParagraphStyle("Source", fontName="Study", fontSize=9.4, leading=13,
+                              textColor=GRAY, spaceBefore=8, spaceAfter=5),
     "cell": ParagraphStyle("Cell", fontName="Study", fontSize=9, leading=13, spaceAfter=0),
     "th": ParagraphStyle("TH", fontName="Study-Bold", fontSize=9, leading=13,
                          textColor=colors.white),
-    "list": ParagraphStyle("List", fontName="Study", fontSize=10.2, leading=14,
-                           leftIndent=13, firstLineIndent=-10, spaceAfter=5),
+    "list": ParagraphStyle("List", fontName="Study", fontSize=10.6, leading=14.9,
+                           leftIndent=13, firstLineIndent=-10, spaceAfter=5,
+                           alignment=TA_JUSTIFY, allowWidows=0, allowOrphans=0),
     "code": ParagraphStyle("Code", fontName="Courier", fontSize=8, leading=11,
                            textColor=NAVY, backColor=LIGHT, leftIndent=5, spaceAfter=8),
     "cover_label": ParagraphStyle("CoverLabel", fontName="Study-Bold", fontSize=13,
@@ -59,7 +63,8 @@ STYLE = {
     "cover_small": ParagraphStyle("CoverSmall", fontName="Study", fontSize=11,
                                   leading=17, textColor=GRAY, spaceAfter=12),
 }
-WIDTH = A4[0] - 94
+MARGIN = 49
+WIDTH = A4[0] - 2 * MARGIN - 12
 
 
 def markup(s):
@@ -84,9 +89,16 @@ class StudyDoc(SimpleDocTemplate):
             self.canv.bookmarkPage(key)
             self.canv.addOutlineEntry(flowable.getPlainText(), key, 0)
             self.notify("TOCEntry", (0, flowable.getPlainText(), self.page, key))
+        elif isinstance(flowable, Paragraph) and flowable.style.name == "H2":
+            key = "section-" + str(getattr(self, "_section", 0))
+            self._section = getattr(self, "_section", 0) + 1
+            self.canv.bookmarkPage(key)
+            self.canv.addOutlineEntry(flowable.getPlainText(), key, 1)
+            self.notify("TOCEntry", (1, flowable.getPlainText(), self.page, key))
 
     def beforeDocument(self):
         self._chapter = 0
+        self._section = 0
 
 
 def furniture(canvas, doc):
@@ -94,16 +106,16 @@ def furniture(canvas, doc):
     canvas.saveState()
     if doc.page > 1:
         canvas.setStrokeColor(colors.HexColor("#C4D8DB"))
-        canvas.line(47, h - 40, w - 47, h - 40)
+        canvas.line(MARGIN, h - 40, w - MARGIN, h - 40)
         canvas.setFillColor(TEAL)
         canvas.setFont("Study-Bold", 9)
-        canvas.drawString(47, h - 31, "TAI LIBRE")
+        canvas.drawString(MARGIN, h - 31, "TAI LIBRE")
         canvas.setFillColor(GRAY)
         canvas.setFont("Study", 8.5)
-        canvas.drawRightString(w - 47, h - 31, "Convocatoria noviembre de 2026")
-        canvas.line(47, 36, w - 47, 36)
-        canvas.drawString(47, 22, "Material independiente · CC BY-SA 4.0")
-        canvas.drawRightString(w - 47, 22, str(doc.page))
+        canvas.drawRightString(w - MARGIN, h - 31, "Convocatoria noviembre de 2026")
+        canvas.line(MARGIN, 36, w - MARGIN, 36)
+        canvas.drawString(MARGIN, 22, "Material independiente · CC BY-SA 4.0")
+        canvas.drawRightString(w - MARGIN, 22, str(doc.page))
     canvas.restoreState()
 
 
@@ -154,6 +166,8 @@ def body(md):
             out.append(para(s[4:], "h3"))
         elif re.match(r"^(- |\d+\. )", s):
             out.append(para(("• " + s[2:]) if s.startswith("- ") else s, "list"))
+        elif s.startswith(("**Fuentes:**", "**Fuente principal:**")):
+            out.append(para(s, "source"))
         else:
             out.append(para(s))
         i += 1
@@ -174,11 +188,16 @@ def build(edition, groups):
         para("Teoría, ejemplos, autoevaluación y referencias normativas. Material independiente; no sustituye la consulta del texto oficial.", "cover_small"),
         para("https://github.com/jossanmar9/oposiciones-tai", "cover_small"),
         PageBreak(), para("Índice", "cover_title"),
-        para("Selecciona un tema para ir a su página.", "cover_small"),
+        para("Selecciona un tema o apartado para ir a su página.", "cover_small"),
     ]
     toc = TableOfContents()
-    toc.levelStyles = [ParagraphStyle("TOC", fontName="Study", fontSize=11, leading=17,
-                                     leftIndent=0, rightIndent=18, spaceAfter=9)]
+    toc.levelStyles = [
+        ParagraphStyle("TOC", fontName="Study-Bold", fontSize=11, leading=15,
+                       leftIndent=0, rightIndent=20, spaceBefore=8, spaceAfter=5,
+                       textColor=NAVY),
+        ParagraphStyle("TOCSection", fontName="Study", fontSize=9.3, leading=13,
+                       leftIndent=17, rightIndent=20, spaceAfter=1.5, textColor=GRAY)
+    ]
     toc.dotsMinLevel = 0
     story.append(toc)
     for b in edition:
@@ -189,7 +208,7 @@ def build(edition, groups):
                 md = md.replace("# ", f"# Bloque {b+1} · ", 1)
             story.extend(body(md))
     target = OUT / name
-    doc = StudyDoc(str(target), pagesize=A4, rightMargin=47, leftMargin=47, topMargin=55,
+    doc = StudyDoc(str(target), pagesize=A4, rightMargin=MARGIN, leftMargin=MARGIN, topMargin=55,
                    bottomMargin=49, title=f"TAI Libre — {label}: {subtitle}", author="TAI Libre",
                    allowSplitting=1)
     doc.multiBuild(story, onFirstPage=furniture, onLaterPages=furniture)

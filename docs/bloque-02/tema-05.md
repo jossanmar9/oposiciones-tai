@@ -191,7 +191,55 @@ Para búsqueda de texto completo puede utilizarse un índice especializado alime
 
 La decisión no depende del volumen por sí solo. Hay sistemas relacionales distribuidos y sistemas NoSQL de pequeña escala. Preguntas de diseño: ¿qué restricciones deben cumplirse de inmediato?, ¿qué consultas son prioritarias?, ¿cómo se relacionan los datos?, ¿qué ocurre si se interrumpe comunicación?, ¿cómo se ajusta capacidad?, ¿puede restaurarse a una hora concreta?, ¿qué tecnología domina el equipo? Para evaluar una alternativa se prepara carga representativa con lecturas y escrituras, datos de prueba sin información real innecesaria, condiciones de error y tareas de administración. Se comparan latencias de percentiles, integridad, coste operativo, recuperación, permisos y documentación; una cifra de rendimiento obtenida en una prueba aislada no demuestra superioridad general.
 
-## 11. Criterios de elección y autoevaluación
+## 11. Lenguaje de datos, integridad, concurrencia y arquitectura de almacenamiento
+
+### Diseño y SQL con restricciones verificables
+
+Consideremos base de datos de soporte con tablas Centro, Técnico, Incidencia y Asignación. Un centro tiene código único, nombre y localidad; un técnico puede atender varios tickets y un ticket varios técnicos; la fecha y rol de asignación pertenecen a relación N:M. Un identificador sintético para incidencia facilita referencias estables, pero el código externo de ticket puede requerir UNIQUE. Conviene usar tipos adecuados: TIMESTAMP con convención de zona horaria, DECIMAL para cantidades exactas, INT para identificadores bajo capacidad y CHAR/VARCHAR según semántica. Evitar almacenar fecha como texto si se requiere ordenar y validar. Una tabla básica podría declararse (SQL ilustrativo general, algunos detalles varían por motor):
+
+```sql
+CREATE TABLE centro (
+  id INTEGER PRIMARY KEY,
+  codigo VARCHAR(20) NOT NULL UNIQUE,
+  nombre VARCHAR(150) NOT NULL
+);
+CREATE TABLE incidencia (
+  id INTEGER PRIMARY KEY,
+  centro_id INTEGER NOT NULL,
+  estado VARCHAR(20) NOT NULL,
+  FOREIGN KEY (centro_id) REFERENCES centro(id),
+  CHECK (estado IN ('abierta','cerrada'))
+);
+```
+
+La clave primaria identifica fila y no admite null; UNIQUE define unicidad y manejo de null depende de semántica y motor. CHECK valida dominio; NOT NULL impide valor desconocido para campo requerido. FK impide centro inexistente, salvo configuraciones o métodos especiales legalmente soportados. La integridad referencial no garantiza que centro sea el correcto para solicitante; la aplicación debe verificar reglas de negocio y autorización. DDL (CREATE, ALTER, DROP) define estructuras; DML (INSERT, UPDATE, DELETE y, según clasificación, consultas) manipula datos, DQL se usa pedagógicamente para SELECT, DCL (GRANT, REVOKE) gestiona privilegios y TCL (COMMIT, ROLLBACK, SAVEPOINT) control transaccional. En DELETE se eliminan filas que cumplan condición, DROP elimina objeto; TRUNCATE tiene semántica y comportamiento transaccional específico de motor y no se confunde con DELETE fila a fila. No ejecutar órdenes destructivas como prueba en producción; revisar alcance, transacción, permisos y respaldos.
+
+Ejemplo de consulta de centros con tickets abiertos, incluidos centros sin ellos:
+
+```sql
+SELECT c.id, c.nombre, COUNT(i.id) AS abiertas
+FROM centro c
+LEFT JOIN incidencia i
+  ON i.centro_id = c.id AND i.estado = 'abierta'
+GROUP BY c.id, c.nombre
+ORDER BY abiertas DESC;
+```
+
+Si movemos i.estado='abierta' a WHERE, los centros sin coincidencia se descartan porque condición sobre null no es verdadera. COUNT(i.id) obtiene cero para filas sin incidencia, COUNT(*) daría uno. GROUP BY agrega filas; HAVING filtra grupos; ORDER BY determina orden final. SQL tiene lógica de tres valores: NULL no es cero ni cadena vacía; IS NULL comprueba ausencia, COALESCE devuelve primer valor no nulo, y expresiones con NULL suelen producir desconocido. Una consulta con NOT IN y lista que contiene NULL puede no devolver lo esperado; NOT EXISTS correlacionado permite expresar ausencia según condición. Las vistas encapsulan consulta y pueden limitar exposición según privilegios; una vista materializada almacena resultado y requiere refresco, no necesariamente actualización inmediata. Procedimientos y funciones permiten ejecución en servidor según motor; triggers se disparan en eventos definidos y pueden imponer reglas o auditoría, pero introducen efectos implícitos y deben documentarse.
+
+### Concurrencia y recuperación: casos numéricos
+
+Dos transacciones T1 y T2 actualizan saldo inicial 100. T1 lee 100 y calcula +20; T2 lee 100 y calcula −10. Si escriben resultados 120 y 90 sin control, la última escritura deja 90 en vez de 110. Esto es actualización perdida. Una actualización atómica del tipo saldo=saldo+20 y saldo=saldo−10 bajo garantías del motor, o bloqueo de fila/aislamiento apropiado, evita patrón. En lectura sucia, T1 escribe 120 no confirmado y T2 lo lee; T1 revierte, T2 tomó decisión sobre dato inexistente. En lectura no repetible, T2 lee 100; T1 confirma 120, T2 repite y observa 120. Fantasma afecta conjunto filtrado: T2 busca tickets abiertos; T1 inserta ticket abierto y confirma; repetir consulta muestra fila adicional según nivel. SQL define niveles y anomalías mínimas; motores implementan garantías y excepciones distintas. Por ejemplo, PostgreSQL interpreta Read Uncommitted como Read Committed bajo su modelo, y Repeatable Read usa instantánea con garantías superiores a mínimo estándar en ciertos aspectos, pero puede haber anomalías de serialización. No memorizar nivel como idéntico en todos los productos; contrastar documentación de cada gestor. Serialización puede abortar transacciones conflictivas, responsabilidad de aplicación es reintentar de manera segura, no ignorar error.
+
+El control por bloqueo maneja modos compartido/exclusivo según recurso y motor; muchos lectores pueden coexistir, escritura exige condiciones de exclusividad. Granularidad fila reduce conflictos frente a tabla pero aumenta gestión; escalamiento depende del producto. En interbloqueo T1 bloquea fila A y espera B, T2 bloquea B y espera A; el motor puede detectar ciclo y abortar víctima. Adquirir recursos en orden establecido y mantener transacciones breves reduce riesgo. Control optimista utiliza versión o condición de actualización y detecta si otro cambió fila; no consiste en no verificar concurrencia. MVCC conserva versiones, lectores obtienen vista conforme a aislamiento y escrituras se coordinan; versiones antiguas requieren limpieza (vacuum u otro mecanismo). Un long-running transaction puede retrasar limpieza y consumir almacenamiento. Write-ahead log garantiza que registro de recuperación precede escritura relevante de páginas; un checkpoint reduce trabajo al reinicio. Copia de base en ejecución requiere protocolo de consistencia, no copiar archivos cualquiera mientras cambian. Restore a punto temporal utiliza backup base y logs según motor. Replicación síncrona puede aumentar durabilidad con coste de latencia, asíncrona reduce espera pero posible pérdida reciente tras failover; no se presupone que cualquier réplica sea respaldo. Una recuperación se prueba con validación de datos, roles, índices y servicios dependientes.
+
+### Motores relacionales, orientados a objetos y NoSQL: modelado comparado
+
+En un modelo relacional, una incidencia y sus comentarios pueden almacenarse en tablas con FK y consultas de unión; actualizar comentarios individualmente y obtener integridad relacional es natural. En documento, incidencia contiene array de comentarios para lectura conjunta; si hay miles sin límite, documento puede crecer excesivamente y generar contención o límites, por lo que referencias separadas pueden convenir. En clave-valor, cache de configuración por id facilita recuperación directa pero no consulta relacional arbitraria. En familia de columnas, claves de partición y ordenación diseñadas por patrón de consulta permiten distribuciones y acceso de alto volumen; un sistema wide-column no equivale a almacenamiento columnar analítico relacional, aunque ambos usan término columna. En grafo, nodos Usuario, Grupo y Recurso con aristas pertenece, puede acceder, permite explorar relaciones de autorización; una consulta debe distinguir relación efectiva de mera conectividad y aplicar controles. En objeto persistente, el identificador de objeto puede mantenerse tras cambiar atributos y referencias apuntan a otros objetos; encapsulación/herencia son propias del modelo, y lenguajes y herramientas de consulta varían. Un ORM traduce objetos a relacional y puede optimizar o degradar consultas; no es una BDOO. La elección se basa en restricciones, patrones de acceso, disponibilidad, consistencia, administración, portabilidad, equipo y coste, no solo etiqueta de tecnología.
+
+La partición horizontal reparte filas; la vertical separa columnas/cargas. Replicación mantiene copias y requiere política de coherencia. Una base con líder y seguidores puede enviar lecturas a réplicas atrasadas; read-after-write debe asegurar visibilidad cuando se requiere. Consistencia eventual permite convergencia si se detienen actualizaciones bajo condiciones, no significa que datos sean arbitrarios ni que actualización se pierda por definición. CAP analiza comportamiento en presencia de partición de red; un diseño puede sacrificar disponibilidad de ciertas operaciones para conservar consistencia o responder con posible divergencia, según política. El teorema no dice que en condiciones normales deba escoger solo dos para siempre. La consistencia de ACID (preservación de invariantes si transacciones correctas) no es idéntica a consistencia linealizable de CAP. BASE describe enfoque pedagógico de disponibilidad básica, estado blando y consistencia eventual, no reemplaza garantías especificadas de cada motor.
+
+## 12. Criterios de elección y autoevaluación
 
 Para expedientes con integridad referencial, transacciones y consultas cruzadas, un relacional es buen punto de partida. Para caché de tokens de sesión con expiración puede convenir clave-valor. Para análisis de relaciones complejas, grafo. En muchos sistemas coexisten motores (persistencia políglota), con coste de sincronización, seguridad y operación. Antes de decidir, comprobar requisitos de recuperación, soporte, coste, licencia, interoperabilidad y competencias.
 

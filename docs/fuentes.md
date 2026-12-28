@@ -59,3 +59,7 @@ La cobertura de epígrafes se ha comprobado; queda abierta una revisión técnic
 ## Método de revisión
 
 Por cada tema, registrar fuentes primarias, fecha de consulta, versión o artículo relevante, licencia cuando corresponda y cotejo de todos los epígrafes del BOE. Los ejemplos y explicaciones nuevos se redactarán de forma independiente.
+
+## Ampliación de los bloques I y II (28/12/2026)
+
+Se han ampliado los quince temas con explicaciones originales, procedimientos, ejemplos y casos resueltos, siguiendo los epígrafes del BOE. Se han contrastado nuevamente el programa, la Constitución consolidada y la reforma del TREBEP de noviembre de 2026. La bibliografía por capítulo sigue siendo la referencia para profundizar y verificar detalles. No se ha incorporado texto de apuntes de terceros sin licencia comprobada. La revisión jurídica y técnica independiente sigue pendiente.

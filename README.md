@@ -6,7 +6,7 @@ Temario abierto y gratuito para preparar el ingreso libre en el Cuerpo de Técni
 
 ## Estado del proyecto
 
-Bloques I y II publicados como temario desarrollado: 15 de 34 temas, 130 páginas y más de 57.000 palabras. El bloque I cuenta con segunda edición ampliada; los bloques III–IV y el PDF unificado siguen pendientes.
+Bloques I y II publicados como temario desarrollado: 15 de 34 temas, 195 páginas y más de 80.000 palabras. El bloque I cuenta con tercera edición ampliada y el II con segunda edición ampliada; los bloques III–IV y el PDF unificado siguen pendientes.
 
 ## Temario
 

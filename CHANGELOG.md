@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## Tercera edición del bloque I y segunda del bloque II — 28/12/2026
+
+- 15 temas ampliados: 80.763 palabras en las fuentes Markdown y 195 páginas en PDF.
+- Bloque I: 47.695 palabras, 114 páginas; ampliación normativa, procedimientos y casos administrativos.
+- Bloque II: 33.068 palabras, 81 páginas; ampliación de fundamentos, ejemplos técnicos y ejercicios resueltos.
+- Nueva maqueta: texto justificado, interlineado mejorado, índice navegable por capítulos y apartados, control de saltos y tablas.
+- Se conservan las preguntas de autoevaluación; los bancos de test y simulacros completos siguen pendientes.
+
 ## Segunda edición del bloque I — 28/12/2026
 
 - Nueve capítulos ampliados a más de 32.500 palabras y 72 páginas.
