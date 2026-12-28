@@ -3,14 +3,29 @@ site_description: Temario abierto para las oposiciones TAI de la AGE
 site_url: https://jossanmar9.github.io/oposiciones-tai/
 repo_url: https://github.com/jossanmar9/oposiciones-tai
 repo_name: jossanmar9/oposiciones-tai
+hooks:
+  - scripts/web_hook.py
 theme:
   name: material
   language: es
   palette:
-    primary: indigo
-    accent: teal
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Modo oscuro
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
   features:
+    - navigation.tabs
     - navigation.sections
+    - search.suggest
+    - search.highlight
     - navigation.top
     - content.code.copy
 markdown_extensions:
@@ -19,6 +34,8 @@ markdown_extensions:
   - pymdownx.superfences
 nav:
   - Inicio: index.md
+  - Descargar PDF: descargas.md
+  - Entrenar online: entrenamiento.md
   - "Bloque 1: Organización del Estado y Administración electrónica":
       - Índice: bloque-01/index.md
       - "Tema 1: Constitución, derechos fundamentales y Corona": bloque-01/tema-01.md
@@ -70,3 +87,4 @@ nav:
   - Simulacros de examen: simulacros/index.md
   - Supuestos prácticos: supuestos-practicos/index.md
   - Fuentes y licencias: fuentes.md
+

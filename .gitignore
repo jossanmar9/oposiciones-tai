@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Datos regenerados durante la compilación web
+/docs/practica/data/

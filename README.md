@@ -4,6 +4,12 @@ Temario abierto y gratuito para preparar el ingreso libre en el Cuerpo de Técni
 
 **Convocatoria de referencia:** Resolución de 24 de noviembre de 2026, publicada en el BOE el 26 de noviembre, [anexo V, apartado 3](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
 
+## Web de estudio
+
+[TAI Libre en GitHub Pages](https://jossanmar9.github.io/oposiciones-tai/) · [Entrenamiento interactivo](https://jossanmar9.github.io/oposiciones-tai/practica/) (requiere Pages activo).
+
+Incluye lectura de los 34 temas, descargas, tests por tema y bloque, supuestos, simulacros, correcciones razonadas, repaso de errores e historial local. La publicación se configura en Settings → Pages → GitHub Actions.
+
 ## Estado del proyecto
 
 **Temario desarrollado completo: 34 de 34 temas**, 155.769 palabras en las fuentes Markdown y 387 páginas sumando las ediciones independientes de los cuatro bloques. También está disponible el [PDF unificado](pdf/TAI_Temario_Completo.pdf), de 382 páginas, con índice y numeración únicos. Disponible también la primera edición generada de entrenamiento; queda pendiente la revisión independiente.
@@ -31,6 +37,10 @@ Disponible primera edición generada: 3.400 ítems, 136 test por temas, 80 por b
 
 **Alcance de la edición generada:** 7.100 instancias de ítems con IDs diferentes, no 7.100 preguntas conceptualmente inéditas. La base consta de 680 asociaciones curadas (170 grupos de cuatro); de ellas se generan 3.400 ítems de banco y 1.700 variantes reservadas. Los casos se construyen desde dos familias de escenarios parametrizados (40 variantes por familia, 25 preguntas cada una), con ejercicios y algunos enunciados compartidos. Los simulacros usan variantes del mismo núcleo conceptual, no una colección completamente inédita. Se han comprobado recuentos, cuatro opciones distintas, claves, consultas de lectura SQL en SQLite y cálculos IPv4; quedan pendientes revisión independiente de todas las afirmaciones, mayor diversidad conceptual y fuentes primarias por ítem. Los test de tema, bloque y acumulativos reutilizan el banco.
 
+## Nueva tanda de redacción individual
+
+272 preguntas de teoría redactadas individualmente (8 por tema): 170 de estudio, 85 de simulacro y 17 reservadas para futuras ampliaciones. Dos supuestos diferentes de 25 preguntas cada uno. [Seis PDF de la nueva tanda](pdf/entrenamiento/revisado/README.md). El simulacro reutiliza los dos supuestos del cuaderno independiente. No sustituye una revisión externa integral de todo el banco inicial.
+
 ## Formatos
 
 - Markdown: una fuente editable por tema.
@@ -53,3 +63,4 @@ Para construir la web: `mkdocs build --strict`. Para generar los PDF, consulta [
 [Fuentes, atribuciones y cambios de convocatoria](docs/fuentes.md). El contenido original se distribuye bajo [CC BY-SA 4.0](LICENSE); los materiales de terceros conservan sus licencias y avisos. No se incorporarán materiales de academias sin permiso de redistribución.
 
 Material independiente, no oficial. Consulta siempre el BOE y el INAP.
+
