@@ -29,7 +29,8 @@ GRAY = colors.HexColor("#566474")
 LIGHT = colors.HexColor("#E8F0F1")
 FONTDIR = Path("/usr/share/fonts/truetype/dejavu")
 for name, file in [("Study", "DejaVuSans.ttf"), ("Study-Bold", "DejaVuSans-Bold.ttf"),
-                   ("Study-Italic", "DejaVuSans-Oblique.ttf"), ("Study-BoldItalic", "DejaVuSans-BoldOblique.ttf")]:
+                   ("Study-Italic", "DejaVuSans-Oblique.ttf"), ("Study-BoldItalic", "DejaVuSans-BoldOblique.ttf"),
+                   ("Study-Code", "DejaVuSansMono.ttf")]:
     pdfmetrics.registerFont(TTFont(name, str(FONTDIR / file)))
 pdfmetrics.registerFontFamily("Study", normal="Study", bold="Study-Bold",
                               italic="Study-Italic", boldItalic="Study-BoldItalic")
@@ -52,8 +53,8 @@ STYLE = {
     "list": ParagraphStyle("List", fontName="Study", fontSize=10.6, leading=14.9,
                            leftIndent=13, firstLineIndent=-10, spaceAfter=5,
                            alignment=TA_JUSTIFY, allowWidows=0, allowOrphans=0),
-    "code": ParagraphStyle("Code", fontName="Courier", fontSize=8, leading=11,
-                           textColor=NAVY, backColor=LIGHT, leftIndent=5, spaceAfter=8),
+    "code": ParagraphStyle("Code", fontName="Study-Code", fontSize=9.2, leading=11.6,
+                           textColor=colors.HexColor("#1D3445"), leftIndent=5, spaceBefore=2, spaceAfter=7),
     "cover_label": ParagraphStyle("CoverLabel", fontName="Study-Bold", fontSize=13,
                                   textColor=TEAL, leading=18, spaceAfter=14),
     "cover_title": ParagraphStyle("CoverTitle", fontName="Study-Bold", fontSize=35,

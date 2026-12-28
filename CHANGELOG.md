@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## Bloque III — 28/12/2026
+
+- Nueve temas desarrollados, 40.053 palabras de fuentes Markdown y 103 páginas en PDF.
+- Modelado, programación, SQL, POO/UML, Jakarta EE y .NET, servicios web, aplicaciones web, accesibilidad y desarrollo seguro, metodologías, CI y control de versiones.
+- Laboratorios y casos resueltos, 80 preguntas de autoevaluación razonada, referencias y código. Verificación de 15 consultas SQL compatibles en SQLite y sintaxis de 11 fragmentos Python; los ejemplos restantes no se han ejecutado en todos los entornos.
+- Portada, índice navegable, numeración, texto justificado y tipografía monoespaciada ampliada para código. El generador incorpora esta mejora; los dos PDF anteriores conservan la edición publicada.
+- Navegación MkDocs y enlaces de descarga actualizados; revisión técnica independiente pendiente.
+
 ## Tercera edición del bloque I y segunda del bloque II — 28/12/2026
 
 - 15 temas ampliados: 80.763 palabras en las fuentes Markdown y 195 páginas en PDF.

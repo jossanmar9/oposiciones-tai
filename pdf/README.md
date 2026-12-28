@@ -4,7 +4,7 @@
 | --- | --- |
 | [TAI_Bloque_01.pdf](TAI_Bloque_01.pdf) | Disponible: 114 páginas, 9 temas (tercera edición ampliada) |
 | [TAI_Bloque_02.pdf](TAI_Bloque_02.pdf) | Disponible: 81 páginas, 6 temas (segunda edición ampliada) |
-| TAI_Bloque_03.pdf | Pendiente |
+| [TAI_Bloque_03.pdf](TAI_Bloque_03.pdf) | Disponible: 103 páginas, 9 temas |
 | TAI_Bloque_04.pdf | Pendiente |
 | TAI_Temario_Completo.pdf | Pendiente |
 

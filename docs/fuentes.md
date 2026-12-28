@@ -63,3 +63,15 @@ Por cada tema, registrar fuentes primarias, fecha de consulta, versión o artíc
 ## Ampliación de los bloques I y II (28/12/2026)
 
 Se han ampliado los quince temas con explicaciones originales, procedimientos, ejemplos y casos resueltos, siguiendo los epígrafes del BOE. Se han contrastado nuevamente el programa, la Constitución consolidada y la reforma del TREBEP de noviembre de 2026. La bibliografía por capítulo sigue siendo la referencia para profundizar y verificar detalles. No se ha incorporado texto de apuntes de terceros sin licencia comprobada. La revisión jurídica y técnica independiente sigue pendiente.
+
+## Revisión del bloque III (28/12/2026)
+
+Redacción original y cotejo de los nueve epígrafes del anexo V. Fuentes técnicas al final de cada capítulo; en particular:
+
+- III.1–III.3: PostgreSQL, documentación de Python, Java, C#, SQL y eventos MySQL.
+- III.4–III.5: OMG UML, especificaciones y tutorial de Jakarta EE, Microsoft Learn (.NET, CLR, ASP.NET Core, EF Core) y ECMA-335.
+- III.6–III.7: RFC 9110/9111/9846, W3C SOAP/WSDL/XML, OpenAPI, WHATWG, ECMAScript y MDN.
+- III.8: RD 1112/2018, PAe (EN 301 549 v3.2.1 / UNE-EN 301 549:2022), WCAG 2.1 y 2.2, ENS, NIST SSDF y OWASP.
+- III.9: Guía Scrum de 2020, Manifiesto Ágil, Git, documentación de integración continua e ISTQB.
+
+Se han comprobado quince consultas SQL sobre el conjunto didáctico con SQLite, y la sintaxis de once fragmentos Python. Los ejemplos específicos de PostgreSQL, Java, .NET y otros entornos no se han probado integralmente. Queda pendiente la revisión técnica independiente. La disponibilidad pública de los documentos técnicos no implica autorización de copia: las explicaciones, ejemplos y laboratorios son propios.

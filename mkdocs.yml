@@ -38,7 +38,17 @@ nav:
       - "Tema 4: Sistemas operativos: Windows, Unix, Linux y móviles": bloque-02/tema-04.md
       - "Tema 5: SGBD relacionales, orientados a objetos y NoSQL": bloque-02/tema-05.md
       - "Tema 6: Inteligencia artificial, inteligencia de negocio, OLTP y OLAP": bloque-02/tema-06.md
-  - "Bloque 3: Desarrollo de sistemas": bloque-03/index.md
+  - "Bloque 3: Desarrollo de sistemas":
+      - Índice: bloque-03/index.md
+      - "Tema 1: Modelado de datos y normalización": bloque-03/tema-01.md
+      - "Tema 2: Lenguajes de programación y estructuras de control": bloque-03/tema-02.md
+      - "Tema 3: SQL, procedimientos, eventos y disparadores": bloque-03/tema-03.md
+      - "Tema 4: Programación orientada a objetos, patrones y UML": bloque-03/tema-04.md
+      - "Tema 5: Java EE, Jakarta EE y .NET": bloque-03/tema-05.md
+      - "Tema 6: Arquitecturas cliente-servidor, multicapas y servicios web": bloque-03/tema-06.md
+      - "Tema 7: Desarrollo web y lenguajes de marcado y script": bloque-03/tema-07.md
+      - "Tema 8: Accesibilidad, usabilidad y desarrollo seguro": bloque-03/tema-08.md
+      - "Tema 9: Repositorios, metodologías, integración continua, pruebas y control de versiones": bloque-03/tema-09.md
   - "Bloque 4: Sistemas y comunicaciones": bloque-04/index.md
   - Resúmenes y esquemas: resumenes/index.md
   - Test: test/index.md
