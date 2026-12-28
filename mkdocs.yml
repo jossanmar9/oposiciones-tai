@@ -61,7 +61,9 @@ nav:
       - "Tema 8: Internet, servicios, HTTP, HTTPS y SSL/TLS": bloque-04/tema-08.md
       - "Tema 9: Seguridad en redes, seguridad perimetral, VPN y puestos de usuario": bloque-04/tema-09.md
       - "Tema 10: Redes de área local, acceso al medio y dispositivos de interconexión": bloque-04/tema-10.md
-  - Resúmenes y esquemas: resumenes/index.md
+  - Resúmenes y esquemas:
+      - Índice: resumenes/index.md
+      - Fichas: resumenes/fichas.md
   - Test:
       - Plan y banco: test/index.md
       - Análisis de exámenes anteriores: test/referencia-examenes.md

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Primera edición generada de entrenamiento — 28/12/2026
+
+- 23 PDF (2.897 páginas), ZIP Markdown. Banco de 3.400 ítems, 136 test temáticos, 80 de bloque, 10 acumulativos, 40 casos, 20 simulacros y 34 fichas.
+- 7.100 instancias con IDs distintos a partir de 680 asociaciones y casos parametrizados; no 7.100 preguntas conceptualmente independientes. Simulacros con variantes reservadas del mismo núcleo.
+- Comprobación de estructura, recuentos, opciones, consulta SQL SQLite y cálculo IPv4; pendiente revisión independiente y mayor variedad.
+
 ## Ampliación del plan de entrenamiento — 28/12/2026
 
 - Analizados cinco cuestionarios aportados: ordinarios 2024 y 2025 (modelos A/B) y extraordinario 2025. Se registran patrones y distribución aproximada sin publicar los PDF ni sus preguntas.

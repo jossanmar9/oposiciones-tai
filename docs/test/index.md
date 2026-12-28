@@ -1,30 +1,18 @@
 # Test de preparación
 
-Banco de preguntas originales de cuatro opciones, una correcta, explicado y vinculado al temario vigente. El diseño se ha actualizado tras analizar [los cuestionarios de 2024 y 2025](referencia-examenes.md).
+Primera edición generada: 3.400 ítems del banco, 100 por tema, 136 test temáticos de 25 preguntas, 80 test de bloque de 50 y 10 acumulativos de 80.
 
-## Plan ampliado
+| Bloque | Ítems | Test de tema | Test de bloque | Preguntas PDF | Soluciones PDF |
+| --- | ---: | ---: | ---: | --- | --- |
+| 1 | 900 | 36 | 20 | [Cuestionarios](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Bloque_01_Preguntas.pdf) | [Solucionario](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Bloque_01_Soluciones.pdf) |
+| 2 | 600 | 24 | 20 | [Cuestionarios](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Bloque_02_Preguntas.pdf) | [Solucionario](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Bloque_02_Soluciones.pdf) |
+| 3 | 900 | 36 | 20 | [Cuestionarios](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Bloque_03_Preguntas.pdf) | [Solucionario](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Bloque_03_Soluciones.pdf) |
+| 4 | 1000 | 40 | 20 | [Cuestionarios](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Bloque_04_Preguntas.pdf) | [Solucionario](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Bloque_04_Soluciones.pdf) |
 
-| Bloque | Temas | Preguntas por tema | Banco único | Test mixtos por bloque |
-| --- | ---: | ---: | ---: | ---: |
-| I | 9 | 100 | 900 | 20 × 50 |
-| II | 6 | 100 | 600 | 20 × 50 |
-| III | 9 | 100 | 900 | 20 × 50 |
-| IV | 10 | 100 | 1.000 | 20 × 50 |
-| **Total** | **34** | | **3.400** | **80 test** |
+10 test acumulativos de 80: [Cuestionarios](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Acumulativos_Preguntas.pdf) · [Solucionario](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Acumulativos_Soluciones.pdf).
 
-Cada tema se dividirá en cuatro test de 25 preguntas (136 test por tema en total). Los 80 test por bloques tendrán 50 preguntas cada uno; 10 test acumulativos de 80 combinarán los bloques. Estas selecciones reutilizarán el banco de 3.400 preguntas; no equivalen a ítems únicos adicionales. Evitar repeticiones dentro de cada test y distribuir exposición a lo largo de los test. Banco y simulacros de examen serán conjuntos separados.
+[Todos los cuestionarios y soluciones en Markdown](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Entrenamiento_Markdown.zip).
 
-## Distribución y dificultad
+**Alcance de la edición generada:** 7.100 instancias de ítems con IDs diferentes, no 7.100 preguntas conceptualmente inéditas. La base consta de 680 asociaciones curadas (170 grupos de cuatro); de ellas se generan 3.400 ítems de banco y 1.700 variantes reservadas. Los casos se construyen desde dos familias de escenarios parametrizados (40 variantes por familia, 25 preguntas cada una), con ejercicios y algunos enunciados compartidos. Los simulacros usan variantes del mismo núcleo conceptual, no una colección completamente inédita. Se han comprobado recuentos, cuatro opciones distintas, claves, consultas de lectura SQL en SQLite y cálculos IPv4; quedan pendientes revisión independiente de todas las afirmaciones, mayor diversidad conceptual y fuentes primarias por ítem. Los test de tema, bloque y acumulativos reutilizan el banco.
 
-Por tema, objetivo orientativo de 25 preguntas básicas, 50 intermedias y 25 avanzadas. Combinar recuerdo exacto de normas, comprensión, aplicación, comparación, cálculos, salida de comandos y fragmentos de código según materia. Incluir enunciados de tipo correcto/incorrecto con negaciones destacadas y opciones plausibles, sin trucos ambiguos.
-
-Cada registro tendrá identificador estable, bloque, tema, epígrafe, dificultad, tipo, enunciado, cuatro opciones, correcta, explicación, fuente primaria, versión/fecha y estado de revisión. Revisar si el contenido es localizable en el temario y ampliar este cuando proceda. El formato de datos estructurado permitirá generar PDF y web desde la misma fuente.
-
-## Entregables
-
-- Banco por bloque en Markdown/datos estructurados, PDF de preguntas y PDF de solucionario razonado.
-- Cuatro cuestionarios de 25 por tema, 20 mixtos de 50 por bloque, 10 acumulativos de 80.
-- Hojas de respuestas y fichero de seguimiento de errores.
-- Edición web interactiva prevista, con repaso por concepto y dificultad.
-
-Objetivos pendientes de elaboración; no se contabilizan como producidos. Consulta [supuestos prácticos](../supuestos-practicos/index.md) y [simulacros](../simulacros/index.md).
+Cada solución identifica el tema de estudio y da una explicación. Cuadernos con portada, numeración, marcadores PDF y hojas de respuesta. Los ejercicios son material independiente y no reproducen los exámenes históricos. [Análisis de exámenes anteriores](referencia-examenes.md).

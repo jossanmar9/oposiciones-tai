@@ -6,7 +6,7 @@ Temario abierto y gratuito para preparar el ingreso libre en el Cuerpo de Técni
 
 ## Estado del proyecto
 
-**Temario desarrollado completo: 34 de 34 temas**, 155.769 palabras en las fuentes Markdown y 387 páginas sumando las ediciones independientes de los cuatro bloques. También está disponible el [PDF unificado](pdf/TAI_Temario_Completo.pdf), de 382 páginas, con índice y numeración únicos. Queda pendiente desarrollar el material de entrenamiento y una revisión independiente.
+**Temario desarrollado completo: 34 de 34 temas**, 155.769 palabras en las fuentes Markdown y 387 páginas sumando las ediciones independientes de los cuatro bloques. También está disponible el [PDF unificado](pdf/TAI_Temario_Completo.pdf), de 382 páginas, con índice y numeración únicos. Disponible también la primera edición generada de entrenamiento; queda pendiente la revisión independiente.
 
 ## Temario
 
@@ -22,12 +22,14 @@ Cada tema incluye desarrollo teórico, ejemplos, conceptos clave y referencias d
 
 ## Entrenamiento
 
-- [Banco de preguntas y test por tema y bloque](docs/test/index.md): objetivo ampliado de 3.400 preguntas originales (100 por tema), 136 test por tema, 80 test de bloque y 10 acumulativos.
-- [Supuestos prácticos](docs/supuestos-practicos/index.md): 40 casos independientes (20+5 preguntas por caso), repartidos entre los dos itinerarios oficiales.
-- [Simulacros completos](docs/simulacros/index.md): 20 exámenes inéditos con 120 minutos, dos casos a elegir, plantillas y solucionarios.
-- [Resúmenes y esquemas](docs/resumenes/index.md).
+Disponible primera edición generada: 3.400 ítems, 136 test por temas, 80 por bloques, 10 acumulativos, 40 casos prácticos y 20 simulacros. [Descargas de los 23 PDF](pdf/entrenamiento/README.md) · [Markdown](pdf/entrenamiento/TAI_Entrenamiento_Markdown.zip) · [34 fichas](docs/resumenes/index.md).
 
-Plan ampliado tras analizar [los cuestionarios de 2024 y 2025](docs/test/referencia-examenes.md): 7.100 preguntas originales previstas (3.400 de banco, 1.000 de casos independientes y 2.700 de simulacros). Los test por tema, bloque y acumulativos seleccionan preguntas del banco. Todos los objetivos de entrenamiento están pendientes de elaboración; las preguntas de autoevaluación de los temas ya publicados son independientes.
+- [Banco y test](docs/test/index.md)
+- [Supuestos prácticos](docs/supuestos-practicos/index.md)
+- [Simulacros](docs/simulacros/index.md)
+- [Análisis histórico](docs/test/referencia-examenes.md)
+
+**Alcance de la edición generada:** 7.100 instancias de ítems con IDs diferentes, no 7.100 preguntas conceptualmente inéditas. La base consta de 680 asociaciones curadas (170 grupos de cuatro); de ellas se generan 3.400 ítems de banco y 1.700 variantes reservadas. Los casos se construyen desde dos familias de escenarios parametrizados (40 variantes por familia, 25 preguntas cada una), con ejercicios y algunos enunciados compartidos. Los simulacros usan variantes del mismo núcleo conceptual, no una colección completamente inédita. Se han comprobado recuentos, cuatro opciones distintas, claves, consultas de lectura SQL en SQLite y cálculos IPv4; quedan pendientes revisión independiente de todas las afirmaciones, mayor diversidad conceptual y fuentes primarias por ítem. Los test de tema, bloque y acumulativos reutilizan el banco.
 
 ## Formatos
 

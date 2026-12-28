@@ -8,13 +8,9 @@
 | [TAI_Bloque_04.pdf](TAI_Bloque_04.pdf) | Disponible: 89 páginas, 10 temas |
 | [TAI_Temario_Completo.pdf](TAI_Temario_Completo.pdf) | Disponible: 382 páginas, los 34 temas con índice único |
 
-## Material de práctica previsto
+## Material de práctica
 
-- Banco de 3.400 preguntas: 136 test por tema, 80 test mixtos por bloque y 10 acumulativos, con soluciones separadas.
-- 40 supuestos prácticos independientes, 20 por itinerario, con solucionarios.
-- 20 simulacros completos inéditos, hojas de respuesta y corrección razonada.
-
-Los PDF de práctica estarán separados del temario para poder imprimir los cuestionarios sin las soluciones.
+[Descargas de entrenamiento: 23 PDF, cuestionarios, soluciones, fichas y Markdown](entrenamiento/README.md). Edición generada de variantes y casos parametrizados; consulta el alcance indicado en ese índice.
 
 ## Generación local
 

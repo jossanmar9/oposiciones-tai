@@ -93,3 +93,7 @@ El PDF unificado incluye los 34 capítulos de las fuentes Markdown, con índice 
 ## Cuestionarios de referencia (28/12/2026)
 
 Se emplearon cinco PDF aportados por el usuario como referencia de formato y dificultad: 2024 A/B, 2025 A/B y extraordinario 2025. [Análisis de los cuadernillos](test/referencia-examenes.md). No se han publicado los originales ni copiado sus preguntas, y no se dispone de las plantillas definitivas de corrección. Las preguntas nuevas serán originales y se contrastarán con el programa y documentación vigente.
+
+## Entrenamiento generado (28/12/2026)
+
+Base de 680 asociaciones redactadas a partir de la estructura del temario y sus fuentes. Cuestionarios con reconocimiento, comparación y contraste, y casos parametrizados de SQL y sistemas. Las referencias apuntan al tema, no a una fuente primaria individual por ítem. Consultas SQL de lectura verificadas en SQLite y cálculos IPv4 mediante ipaddress. No se han probado todos los comandos ni revisado independientemente todos los datos.

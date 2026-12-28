@@ -1,35 +1,14 @@
 # Simulacros de examen
 
-Se prepararán veinte simulacros completos originales e inéditos, siguiendo las normas de ingreso libre de la convocatoria de noviembre de 2026.
+Disponibles 20 simulacros de entrenamiento que respetan la estructura de la convocatoria: teoría 80 + 5 reservas y dos supuestos a elegir de 20 + 5 reservas. 2.700 instancias. Los ítems teóricos reservados usan la misma base conceptual que el banco; los casos son variantes parametrizadas de dos familias de entrenamiento. No constituyen una prueba de preguntas completamente inéditas.
 
-## Formato de cada simulacro
+| Simulacros | Cuadernillo | Solucionario |
+| --- | --- | --- |
+| 1–5 | [Cuestionarios](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Simulacros_01_Preguntas.pdf) | [Solucionario](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Simulacros_01_Soluciones.pdf) |
+| 6–10 | [Cuestionarios](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Simulacros_02_Preguntas.pdf) | [Solucionario](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Simulacros_02_Soluciones.pdf) |
+| 11–15 | [Cuestionarios](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Simulacros_03_Preguntas.pdf) | [Solucionario](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Simulacros_03_Soluciones.pdf) |
+| 16–20 | [Cuestionarios](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Simulacros_04_Preguntas.pdf) | [Solucionario](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Simulacros_04_Soluciones.pdf) |
 
-| Parte | Preguntas | Reservas |
-| --- | ---: | ---: |
-| Teoría de los cuatro bloques | 80 | 5 |
-| Supuesto A (bloques II + III) | 20 | 5 |
-| Supuesto B (bloques II + IV) | 20 | 5 |
+[Todos los cuestionarios y soluciones en Markdown](https://github.com/jossanmar9/oposiciones-tai/raw/refs/heads/main/pdf/entrenamiento/TAI_Entrenamiento_Markdown.zip).
 
-Se elige solo uno de los dos supuestos. El tiempo máximo conjunto es 120 minutos. Los aciertos suman un punto directo, errores restan un tercio y blancos no penalizan. Las reservas se utilizan en orden cuando se anula una pregunta evaluable.
-
-Ambas partes son obligatorias y eliminatorias. La nota oficial de cada parte se transforma a una escala de 0 a 50 según los criterios y mínimos directos de la Comisión Permanente de Selección; se requieren 25 puntos transformados en cada parte. La nota estimada de un simulacro no constituye calificación oficial ni predice la nota de corte.
-
-Fuente: [BOE-A-2026-24839, anexo V, apartado 2](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
-
-## Diseño y volumen
-
-Cada cuadernillo contiene 135 ítems, incluyendo ambas opciones prácticas y sus reservas. Se contestan 100 evaluables y hasta diez reservas. Los 20 simulacros aportarán 1.700 preguntas teóricas (incluidas reservas) y 40 casos nuevos (1.000 preguntas prácticas), total 2.700 ítems originales adicionales, separados del banco de estudio y los casos independientes.
-
-Distribución base orientativa de la teoría: I 20, II 14, III 23 y IV 23; variar el reparto y cubrir epígrafes nuevos. La distribución procede de [la revisión de exámenes de 2024 y 2025](../test/referencia-examenes.md), no está fijada por el BOE. Los simulacros 1–5 introducirán el formato a dificultad realista, 6–15 serán mixtos de nivel examen y 16–20 de exigencia alta. Mantener el tiempo de 120 minutos y las mismas condiciones de corrección.
-
-Registrar por separado puntuaciones directas: aciertos − errores/3 en teoría y supuesto elegido. Convertir a nota orientativa solo con criterio explícito, sin simular un corte oficial desconocido.
-
-## Materiales previstos
-
-- Cuadernillo sin respuestas y hoja de respuestas.
-- Solucionario con razonamiento y referencias.
-- Registro de aciertos, errores, blancos, puntuación directa, duración y temas que requieren repaso.
-- Edición web interactiva con cronómetro y resultados y edición PDF imprimible.
-- Exámenes de convocatorias anteriores: enlaces a [documentación oficial del INAP](https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales), sin copiar materiales cuya reutilización no se haya verificado.
-
-Estado: pendiente de elaboración.
+Tiempo conjunto: 120 minutos. Elige un solo supuesto. Puntuación directa de cada parte = aciertos − errores/3; blancos no penalizan. Reservas en orden ante anulaciones. Ambas partes eliminatorias; nota transformada de 0 a 50 por parte según baremo oficial, mínimo 25 en cada una. [BOE, anexo V](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839). Se incluyen hojas de respuestas y solucionarios; pendiente revisión editorial de diversidad y dificultad.
