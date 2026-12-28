@@ -62,7 +62,9 @@ nav:
       - "Tema 9: Seguridad en redes, seguridad perimetral, VPN y puestos de usuario": bloque-04/tema-09.md
       - "Tema 10: Redes de área local, acceso al medio y dispositivos de interconexión": bloque-04/tema-10.md
   - Resúmenes y esquemas: resumenes/index.md
-  - Test: test/index.md
+  - Test:
+      - Plan y banco: test/index.md
+      - Análisis de exámenes anteriores: test/referencia-examenes.md
   - Simulacros de examen: simulacros/index.md
   - Supuestos prácticos: supuestos-practicos/index.md
   - Fuentes y licencias: fuentes.md

@@ -1,28 +1,30 @@
 # Test de preparación
 
-Banco de preguntas originales de cuatro opciones, una correcta, con soluciones justificadas y referencia al tema y, cuando proceda, artículo o documento técnico vigente.
+Banco de preguntas originales de cuatro opciones, una correcta, explicado y vinculado al temario vigente. El diseño se ha actualizado tras analizar [los cuestionarios de 2024 y 2025](referencia-examenes.md).
 
-## Plan de publicación
+## Plan ampliado
 
-| Bloque | Temas | Objetivo de preguntas por tema | Banco inicial | Test de bloque |
+| Bloque | Temas | Preguntas por tema | Banco único | Test mixtos por bloque |
 | --- | ---: | ---: | ---: | ---: |
-| I | 9 | 30 | 270 | 5 × 50 |
-| II | 6 | 30 | 180 | 5 × 50 |
-| III | 9 | 30 | 270 | 5 × 50 |
-| IV | 10 | 30 | 300 | 5 × 50 |
-| **Total** | **34** | | **1.020** | **20 test** |
+| I | 9 | 100 | 900 | 20 × 50 |
+| II | 6 | 100 | 600 | 20 × 50 |
+| III | 9 | 100 | 900 | 20 × 50 |
+| IV | 10 | 100 | 1.000 | 20 × 50 |
+| **Total** | **34** | | **3.400** | **80 test** |
 
-Objetivos de trabajo, no preguntas ya publicadas. Los test de bloque seleccionarán preguntas del banco, por lo que podrán reutilizarse preguntas; las cifras de ejercicios no equivalen a preguntas únicas.
+Cada tema se dividirá en cuatro test de 25 preguntas (136 test por tema en total). Los 80 test por bloques tendrán 50 preguntas cada uno; 10 test acumulativos de 80 combinarán los bloques. Estas selecciones reutilizarán el banco de 3.400 preguntas; no equivalen a ítems únicos adicionales. Evitar repeticiones dentro de cada test y distribuir exposición a lo largo de los test. Banco y simulacros de examen serán conjuntos separados.
 
-## Modalidades
+## Distribución y dificultad
 
-- Por tema, para consolidar la teoría.
-- Por bloque, para repasar contenidos mezclados.
-- Acumulativos, para combinar bloques ya estudiados.
-- Repaso de errores, por concepto y dificultad.
+Por tema, objetivo orientativo de 25 preguntas básicas, 50 intermedias y 25 avanzadas. Combinar recuerdo exacto de normas, comprensión, aplicación, comparación, cálculos, salida de comandos y fragmentos de código según materia. Incluir enunciados de tipo correcto/incorrecto con negaciones destacadas y opciones plausibles, sin trucos ambiguos.
 
-Cada ítem tendrá identificador estable (por ejemplo, I.01.001), bloque, tema, dificultad, enunciado, cuatro opciones, respuesta correcta y explicación. La posición de la opción correcta variará; se evitarán ambigüedades, opciones parcialmente correctas y referencias desactualizadas.
+Cada registro tendrá identificador estable, bloque, tema, epígrafe, dificultad, tipo, enunciado, cuatro opciones, correcta, explicación, fuente primaria, versión/fecha y estado de revisión. Revisar si el contenido es localizable en el temario y ampliar este cuando proceda. El formato de datos estructurado permitirá generar PDF y web desde la misma fuente.
 
-Las soluciones se mostrarán separadas en el material imprimible. Se prepararán versiones web y PDF.
+## Entregables
 
-Para practicar el examen completo, consulta [Simulacros](../simulacros/index.md).
+- Banco por bloque en Markdown/datos estructurados, PDF de preguntas y PDF de solucionario razonado.
+- Cuatro cuestionarios de 25 por tema, 20 mixtos de 50 por bloque, 10 acumulativos de 80.
+- Hojas de respuestas y fichero de seguimiento de errores.
+- Edición web interactiva prevista, con repaso por concepto y dificultad.
+
+Objetivos pendientes de elaboración; no se contabilizan como producidos. Consulta [supuestos prácticos](../supuestos-practicos/index.md) y [simulacros](../simulacros/index.md).

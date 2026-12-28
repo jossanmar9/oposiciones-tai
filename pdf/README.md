@@ -10,9 +10,9 @@
 
 ## Material de práctica previsto
 
-- Test por tema y test mixtos por bloque, con soluciones separadas.
-- Supuestos prácticos por itinerario, con solucionarios.
-- Simulacros completos, hojas de respuesta y corrección.
+- Banco de 3.400 preguntas: 136 test por tema, 80 test mixtos por bloque y 10 acumulativos, con soluciones separadas.
+- 40 supuestos prácticos independientes, 20 por itinerario, con solucionarios.
+- 20 simulacros completos inéditos, hojas de respuesta y corrección razonada.
 
 Los PDF de práctica estarán separados del temario para poder imprimir los cuestionarios sin las soluciones.
 

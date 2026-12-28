@@ -22,12 +22,12 @@ Cada tema incluye desarrollo teórico, ejemplos, conceptos clave y referencias d
 
 ## Entrenamiento
 
-- [Banco de preguntas y test por tema y bloque](docs/test/index.md): objetivo inicial de 1.020 preguntas originales y 20 test de bloque en total (5 por bloque).
-- [Supuestos prácticos](docs/supuestos-practicos/index.md): 20 casos, repartidos entre los dos itinerarios oficiales.
-- [Simulacros completos](docs/simulacros/index.md): 10 exámenes de práctica con 120 minutos, plantillas y solucionarios.
+- [Banco de preguntas y test por tema y bloque](docs/test/index.md): objetivo ampliado de 3.400 preguntas originales (100 por tema), 136 test por tema, 80 test de bloque y 10 acumulativos.
+- [Supuestos prácticos](docs/supuestos-practicos/index.md): 40 casos independientes (20+5 preguntas por caso), repartidos entre los dos itinerarios oficiales.
+- [Simulacros completos](docs/simulacros/index.md): 20 exámenes inéditos con 120 minutos, dos casos a elegir, plantillas y solucionarios.
 - [Resúmenes y esquemas](docs/resumenes/index.md).
 
-Todos los objetivos de entrenamiento están pendientes de elaboración; las preguntas de autoevaluación de los temas ya publicados son independientes.
+Plan ampliado tras analizar [los cuestionarios de 2024 y 2025](docs/test/referencia-examenes.md): 7.100 preguntas originales previstas (3.400 de banco, 1.000 de casos independientes y 2.700 de simulacros). Los test por tema, bloque y acumulativos seleccionan preguntas del banco. Todos los objetivos de entrenamiento están pendientes de elaboración; las preguntas de autoevaluación de los temas ya publicados son independientes.
 
 ## Formatos
 

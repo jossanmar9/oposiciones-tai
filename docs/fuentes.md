@@ -89,3 +89,7 @@ Redacción original de los diez temas con cotejo de los epígrafes del anexo V. 
 El bloque incluye ejercicios de red, RPO/RTO, casos de administración y diagnóstico, y explicaciones independientes. No se ha reproducido texto de academias ni apuntes de terceros sin autorización. Se comprobó estructura, índice, cobertura y maquetación; los comandos y ejemplos no se han probado integralmente en todas las plataformas y sigue pendiente una revisión técnica independiente.
 
 El PDF unificado incluye los 34 capítulos de las fuentes Markdown, con índice único; no sustituye la consulta de fuentes oficiales ni el entrenamiento con exámenes.
+
+## Cuestionarios de referencia (28/12/2026)
+
+Se emplearon cinco PDF aportados por el usuario como referencia de formato y dificultad: 2024 A/B, 2025 A/B y extraordinario 2025. [Análisis de los cuadernillos](test/referencia-examenes.md). No se han publicado los originales ni copiado sus preguntas, y no se dispone de las plantillas definitivas de corrección. Las preguntas nuevas serán originales y se contrastarán con el programa y documentación vigente.

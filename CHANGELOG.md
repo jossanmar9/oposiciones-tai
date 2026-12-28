@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Ampliación del plan de entrenamiento — 28/12/2026
+
+- Analizados cinco cuestionarios aportados: ordinarios 2024 y 2025 (modelos A/B) y extraordinario 2025. Se registran patrones y distribución aproximada sin publicar los PDF ni sus preguntas.
+- Objetivo ampliado a 3.400 preguntas de banco, 136 test por tema, 80 por bloque, 10 acumulativos, 40 casos independientes y 20 simulacros inéditos (7.100 ítems originales previstos en total).
+- Se definen trazabilidad de normas/versiones, verificación de cálculos y fragmentos, solucionarios separados y exclusión de preguntas ya practicadas en simulacros. Elaboración de los ítems pendiente.
+
 ## Bloque IV y edición unificada — 28/12/2026
 
 - Diez temas desarrollados: 34.953 palabras de fuentes Markdown y 89 páginas; administración de sistemas, almacenamiento, correo, contenedores, nube, LAN, seguridad, CPD, comunicaciones, TCP/IP, HTTP, TLS y VPN.
