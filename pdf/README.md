@@ -8,6 +8,14 @@
 | TAI_Bloque_04.pdf | Pendiente |
 | TAI_Temario_Completo.pdf | Pendiente |
 
+## Material de práctica previsto
+
+- Test por tema y test mixtos por bloque, con soluciones separadas.
+- Supuestos prácticos por itinerario, con solucionarios.
+- Simulacros completos, hojas de respuesta y corrección.
+
+Los PDF de práctica estarán separados del temario para poder imprimir los cuestionarios sin las soluciones.
+
 ## Generación local
 
 En Debian/Ubuntu o Linux Mint, instala fuentes DejaVu Sans y ReportLab:

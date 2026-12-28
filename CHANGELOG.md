@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Plan de entrenamiento — 28/12/2026
+
+- Documentación del banco de preguntas, test por bloque, supuestos prácticos y simulacros conforme al formato de ingreso libre.
+- Navegación y planificación de versiones PDF de ejercicios y solucionarios.
+- Los objetivos de preguntas y simulacros se encuentran pendientes de elaboración.
+
 ## Bloque I — 28/12/2026
 
 - Primera edición de los nueve temas del bloque I, con ejemplos, tablas y 49 preguntas de autoevaluación razonada.

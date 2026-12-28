@@ -20,6 +20,15 @@ Primera edición del bloque I publicada: 9 de 34 temas desarrollados. Los bloque
 
 Cada tema tendrá desarrollo teórico, ejemplos, conceptos clave y referencias verificables. Se añadirán resúmenes, esquemas, preguntas razonadas y supuestos prácticos.
 
+## Entrenamiento
+
+- [Banco de preguntas y test por tema y bloque](docs/test/index.md): objetivo inicial de 1.020 preguntas originales y 20 test de bloque en total (5 por bloque).
+- [Supuestos prácticos](docs/supuestos-practicos/index.md): 20 casos, repartidos entre los dos itinerarios oficiales.
+- [Simulacros completos](docs/simulacros/index.md): 10 exámenes de práctica con 120 minutos, plantillas y solucionarios.
+- [Resúmenes y esquemas](docs/resumenes/index.md).
+
+Todos los objetivos de entrenamiento están pendientes de elaboración; las preguntas de autoevaluación de los temas ya publicados son independientes.
+
 ## Formatos
 
 - Markdown: una fuente editable por tema.
