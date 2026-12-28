@@ -13,25 +13,29 @@ theme:
       primary: indigo
       accent: teal
       toggle:
-        icon: material/weather-night
+        icon: material/brightness-7
         name: Modo oscuro
     - scheme: slate
       primary: indigo
       accent: teal
       toggle:
-        icon: material/weather-sunny
+        icon: material/brightness-4
         name: Modo claro
   features:
-    - navigation.tabs
     - navigation.sections
+    - navigation.expand
     - search.suggest
     - search.highlight
     - navigation.top
     - content.code.copy
+extra_css:
+  - estilos/estudio.css
 markdown_extensions:
   - admonition
   - tables
   - pymdownx.superfences
+  - toc:
+      permalink: true
 nav:
   - Inicio: index.md
   - Descargar PDF: descargas.md
