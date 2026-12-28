@@ -1,23 +1,23 @@
 # Edición en PDF
 
-La edición final contendrá cinco archivos:
-
-- TAI_Bloque_01.pdf
-- TAI_Bloque_02.pdf
-- TAI_Bloque_03.pdf
-- TAI_Bloque_04.pdf
-- TAI_Temario_Completo.pdf
-
-Los archivos todavía no están publicados. Se generarán exclusivamente cuando estén presentes los capítulos del bloque correspondiente.
+| Volumen | Estado |
+| --- | --- |
+| [TAI_Bloque_01.pdf](TAI_Bloque_01.pdf) | Disponible: 39 páginas, 9 temas |
+| TAI_Bloque_02.pdf | Pendiente |
+| TAI_Bloque_03.pdf | Pendiente |
+| TAI_Bloque_04.pdf | Pendiente |
+| TAI_Temario_Completo.pdf | Pendiente |
 
 ## Generación local
 
-Instala Pandoc, XeLaTeX y las fuentes de LaTeX (por ejemplo, en Debian/Ubuntu: `sudo apt install pandoc texlive-xetex texlive-lang-spanish texlive-latex-extra`).
-
-Desde la raíz del repositorio:
+En Debian/Ubuntu o Linux Mint, instala fuentes DejaVu Sans y ReportLab:
 
 ```bash
-python3 scripts/build_pdf.py
+sudo apt install fonts-dejavu-core
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python3 scripts/build_pdf.py --bloque 1
 ```
 
-Los temas se colocarán en `docs/bloque-01/tema-01.md`, etc. Los documentos tendrán portada, tabla de contenidos y números de página. El script comprobará la presencia de los 34 capítulos antes de generar la colección completa. Los PDF se crearán en `pdf/`.
+La opción `--bloque 1` genera el bloque de forma independiente. Cuando estén desarrollados los 34 temas, ejecuta `python3 scripts/build_pdf.py` para compilar los cinco volúmenes. La fuente de cada capítulo es Markdown; los PDF incluyen portada, índice navegable, marcadores y paginación.

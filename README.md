@@ -6,13 +6,13 @@ Temario abierto y gratuito para preparar el ingreso libre en el Cuerpo de Técni
 
 ## Estado del proyecto
 
-En preparación. El índice de los 34 temas está organizado; todavía no se han publicado los temas desarrollados ni los PDF finales.
+Primera edición del bloque I publicada: 9 de 34 temas desarrollados. Los bloques II–IV y el PDF unificado siguen pendientes.
 
 ## Temario
 
 | Bloque | Temas | Material |
 | --- | ---: | --- |
-| 1. Organización del Estado y Administración electrónica | 9 | [Índice](docs/bloque-01/index.md) |
+| 1. Organización del Estado y Administración electrónica | 9 | [Temario](docs/bloque-01/index.md) · [PDF](pdf/TAI_Bloque_01.pdf) |
 | 2. Tecnología básica | 6 | [Índice](docs/bloque-02/index.md) |
 | 3. Desarrollo de sistemas | 9 | [Índice](docs/bloque-03/index.md) |
 | 4. Sistemas y comunicaciones | 10 | [Índice](docs/bloque-04/index.md) |
@@ -24,7 +24,7 @@ Cada tema tendrá desarrollo teórico, ejemplos, conceptos clave y referencias v
 
 - Markdown: una fuente editable por tema.
 - Web: MkDocs Material, preparada para GitHub Pages.
-- PDF: cuatro volúmenes por bloques y un volumen unificado, con portada, índice y paginación. Consulta [la planificación de descargas](pdf/README.md).
+- PDF: cuatro volúmenes por bloques y un volumen unificado, con portada, índice y paginación. Consulta [las descargas disponibles](pdf/README.md).
 
 ## Desarrollo local
 

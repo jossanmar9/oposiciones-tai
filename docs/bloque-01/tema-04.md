@@ -1,0 +1,115 @@
+# Tema 4. Empleo público, transparencia y Agenda 2030
+
+**Programa:** TREBEP y normativa aplicable: derechos y deberes, provisión, promoción y carrera, situaciones administrativas, incompatibilidades y régimen sancionador; Ley 19/2013; Agenda 2030 y ODS.
+
+## 1. Marco del empleo público
+
+El Real Decreto Legislativo 5/2015 aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP). Establece las bases del régimen estatutario de los funcionarios y determina normas aplicables al personal laboral. Se complementa, para la AGE, con legislación de función pública, el RD 364/1995 de ingreso y provisión, la Ley 53/1984 de incompatibilidades y el libro segundo del RDL 6/2023, entre otras normas. El acceso debe respetar igualdad, mérito, capacidad y publicidad.
+
+| Clase (arts. 8-12) | Característica |
+|---|---|
+| Funcionario de carrera | Relación estatutaria permanente por nombramiento legal |
+| Funcionario interino | Nombramiento temporal por causa justificada de necesidad y urgencia |
+| Personal laboral | Contrato de trabajo; fijo, indefinido o temporal |
+| Eventual | Nombramiento no permanente para confianza o asesoramiento especial |
+
+Solo los funcionarios pueden ejercer funciones que impliquen participación directa o indirecta en potestades públicas o salvaguardia de intereses generales en los términos establecidos por las leyes. El personal directivo profesional del art. 13 se rige por reglas específicas de mérito, capacidad, idoneidad y evaluación.
+
+Las causas del nombramiento interino incluyen plazas vacantes cuando no sea posible cubrirlas por carrera (máximo general tres años, con excepción legal vinculada a convocatoria), sustitución transitoria, programas temporales (hasta tres años ampliables hasta doce meses según legislación) y exceso o acumulación de tareas (hasta nueve meses en dieciocho). No confundir selección de interinos con adquisición de condición de funcionario de carrera.
+
+Los cuerpos y escalas se clasifican por requisitos de titulación: A1 y A2, título universitario de grado salvo supuestos legales; B, Técnico Superior; C1, Bachiller o Técnico; C2, ESO. También existen agrupaciones profesionales sin requisito de titulación del sistema educativo. TAI pertenece al subgrupo C1.
+
+## 2. Derechos individuales y colectivos
+
+El art. 14 recoge inamovilidad de la condición de funcionario de carrera, desempeño efectivo de funciones, progresión profesional, retribuciones, formación continua, defensa jurídica por ejercicio legítimo de funciones, intimidad y dignidad, no discriminación, conciliación, libertad de expresión dentro de límites legales, seguridad y salud, vacaciones, permisos, jubilación y prestaciones. La inamovilidad de la condición no equivale a conservar siempre el mismo puesto.
+
+El art. 15 contempla libertad sindical, negociación colectiva y participación en determinación de condiciones, huelga con garantía de servicios esenciales, planteamiento de conflictos colectivos y reunión. La negociación colectiva de funcionarios se instrumenta a través de mesas y pactos o acuerdos en el marco de competencias y legalidad presupuestaria. No confundir negociación colectiva con decisión unilateral del empleado.
+
+Los permisos y vacaciones se regulan en arts. 48-50 y normas aplicables. Conviene estudiar siempre su redacción consolidada y las instrucciones específicas de la AGE, pues pueden modificarse (por ejemplo, permisos asociados a nacimiento, cuidado y conciliación). El teletrabajo del art. 47 bis requiere autorización, es compatible con presencialidad y debe contribuir a organización mediante objetivos y evaluación; como regla, carácter voluntario y reversible salvo supuestos excepcionales justificados.
+
+Las retribuciones básicas comprenden sueldo y trienios ligados al subgrupo, además de los componentes básicos de pagas extraordinarias. Las complementarias atienden carrera, características del puesto, rendimiento o servicios extraordinarios. Las indemnizaciones por servicio son concepto distinto.
+
+## 3. Deberes y código de conducta
+
+Los arts. 52-54 obligan a desempeñar tareas con diligencia y velar por intereses generales, con sujeción a Constitución y ordenamiento. Principios éticos: objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez e igualdad.
+
+Debe actuarse sin conflicto de intereses, rechazar favores que excedan usos habituales, guardar secreto de materias clasificadas y discreción sobre asuntos conocidos por el cargo. Se obedecen instrucciones profesionales, excepto cuando constituyan infracción manifiesta del ordenamiento, en cuyo caso se informa de inmediato a órganos de inspección procedentes. Debe atenderse al ciudadano, conservar recursos públicos y mantener actualizada la formación.
+
+Ejemplo TAI: consultar un expediente por mera curiosidad vulnera finalidad profesional y confidencialidad aunque no se difunda. El administrador debe disponer solo de privilegios necesarios, usar cuentas nominativas y registrar accesos.
+
+## 4. Acceso, carrera y provisión
+
+Los arts. 55-62 regulan principios, requisitos, órganos de selección y adquisición de la condición de funcionario. El proceso de carrera requiere superar selección, nombramiento publicado, acatamiento de Constitución y ordenamiento y toma de posesión en plazo. La oposición evalúa pruebas; el concurso valora méritos; concurso-oposición combina ambos. El concurso puro para carrera es excepcional y requiere ley.
+
+Carrera profesional es el conjunto ordenado de oportunidades de ascenso. El art. 16 distingue carrera horizontal (progresión sin cambiar necesariamente de puesto), vertical (ascenso mediante provisión), promoción interna vertical (acceso a cuerpo o escala de subgrupo superior) y horizontal (acceso a cuerpo o escala del mismo subgrupo). La evaluación del desempeño del art. 20 mide conducta profesional y rendimiento o resultados mediante sistemas objetivos, transparentes, imparciales y no discriminatorios. El RDL 6/2023 desarrolla materias en la AGE, incluidas planificación y carrera horizontal; deben atenderse sus normas de desarrollo.
+
+Provisión es ocupación de puestos por personal ya funcionario. El concurso es procedimiento normal, basado en méritos y capacidades evaluados por órganos colegiados. La libre designación con convocatoria pública permite apreciación discrecional de idoneidad para puestos determinados, pero no arbitrariedad. Hay otras formas de movilidad por necesidades de servicio, adscripción provisional, comisión de servicios, permutas u otros supuestos legalmente previstos.
+
+La oferta de empleo público identifica necesidades de recursos humanos con asignación presupuestaria que deben proveerse con incorporación de nuevo ingreso. El art. 70 establece ejecución en plazo improrrogable de tres años. La relación de puestos de trabajo ordena puestos con denominación, grupo, cuerpo cuando proceda, provisión y complementos.
+
+## 5. Situaciones administrativas
+
+| Situación | Idea central |
+|---|---|
+| Servicio activo | Desempeño de puesto o supuesto equiparado |
+| Servicios especiales | Supuestos tasados de cargos o funciones públicas; derechos específicos de reserva/cómputo |
+| Servicio en otras Administraciones | Tras transferencia o provisión en otra Administración, con régimen del art. 88 |
+| Excedencia | Separación temporal con distintos requisitos y efectos según causa |
+| Suspensión | Privación temporal de funciones y derechos inherentes en términos legales |
+
+La excedencia voluntaria por interés particular requiere normalmente cinco años de servicios efectivos inmediatamente anteriores; leyes de función pública pueden reducir período y fijar permanencia. No devenga retribuciones ni computa para ascensos, trienios y derechos de Seguridad Social en los términos del art. 89. La excedencia por agrupación familiar tiene régimen específico. El cuidado de hijos o familiares hasta segundo grado que no puedan valerse por sí mismos y no trabajen por cuenta remunerada permite hasta tres años; computa a efectos previstos y tiene reserva de puesto durante al menos dos años, posteriormente puesto en misma localidad y retribución equivalente. La excedencia por violencia de género o sexual y por violencia terrorista tiene garantías especiales.
+
+Suspensión firme resulta de sentencia penal o sanción disciplinaria; la suspensión provisional es medida cautelar y se somete a plazos y consecuencias legales. No equivale necesariamente a pérdida de condición. Las causas de pérdida de la condición de carrera se recogen en el art. 63: renuncia, pérdida de nacionalidad, jubilación total, sanción firme de separación y pena firme de inhabilitación en los términos legales.
+
+## 6. Incompatibilidades y régimen disciplinario
+
+La Ley 53/1984 establece dedicación a un solo puesto público como principio, salvo supuestos autorizados, y prohíbe actividades que menoscaben cumplimiento o comprometan imparcialidad. El segundo puesto público requiere autorización y las actividades privadas deben someterse a reconocimiento de compatibilidad cuando proceda; una actividad privada directamente relacionada con asuntos del puesto está especialmente restringida. El art. 19 enumera actividades exceptuadas (por ejemplo, determinados actos de creación literaria o científica y administración del patrimonio personal, con sus límites).
+
+El TREBEP distingue faltas muy graves, graves y leves. Entre las muy graves del art. 95: incumplimiento del deber de respeto a Constitución, discriminación, abandono del servicio, adopción de acuerdos manifiestamente ilegales que causen perjuicio grave, publicación o utilización indebida de documentación o información accesible por razón del cargo y acoso. Las sanciones incluyen separación del servicio (solo por muy graves), despido disciplinario laboral, suspensión firme, traslado forzoso, demérito y apercibimiento. Rigen legalidad, tipicidad, irretroactividad desfavorable, proporcionalidad, culpabilidad y presunción de inocencia.
+
+| Prescripción (art. 97) | Muy grave | Grave | Leve |
+|---|---:|---:|---:|
+| Faltas | 3 años | 2 años | 6 meses |
+| Sanciones | 3 años | 2 años | 1 año |
+
+Para faltas se cuenta desde la comisión o cese si son continuadas; para sanciones desde firmeza de la resolución. Una falta grave o muy grave requiere procedimiento previo; las leves pueden seguir procedimiento sumario con audiencia.
+
+## 7. Transparencia y buen gobierno
+
+La Ley 19/2013 contiene tres grandes materias: transparencia de actividad pública (publicidad activa y derecho de acceso), buen gobierno y Consejo de Transparencia y Buen Gobierno (CTBG). Publicidad activa implica publicación periódica y actualizada sin solicitud de información institucional, jurídica y económica, presupuestaria y estadística. El Portal de Transparencia facilita acceso en el ámbito estatal.
+
+Cualquier persona puede ejercer derecho de acceso a información pública: contenidos o documentos que obran en poder de sujetos obligados y fueron elaborados o adquiridos en ejercicio de funciones. No necesita motivar la solicitud. El art. 14 enumera límites, como seguridad nacional, defensa, relaciones exteriores, seguridad pública, investigación de ilícitos, intereses económicos y comerciales, secreto profesional, entre otros. Su aplicación debe ser justificada y proporcionada. La protección de datos se pondera conforme al art. 15; puede facilitarse acceso parcial o anonimizado cuando proceda.
+
+La resolución se notifica en un mes desde recepción por órgano competente, ampliable otro mes por volumen o complejidad con notificación. El silencio es desestimatorio. Puede reclamarse potestativamente ante CTBG en el plazo de un mes según art. 24; el plazo máximo de resolución de reclamación es tres meses. No confundir estos plazos con el acceso a datos personales del RGPD. El título de buen gobierno fija principios de actuación y régimen sancionador para altos cargos incluidos en su ámbito.
+
+## 8. Agenda 2030 y ODS
+
+La Agenda 2030 fue aprobada por Naciones Unidas en 2015. Contiene 17 Objetivos de Desarrollo Sostenible y 169 metas, de alcance universal, integradas en dimensiones social, económica y ambiental. Los objetivos abarcan fin de pobreza, hambre cero, salud, educación, igualdad de género, agua y saneamiento, energía, trabajo decente, industria e innovación, reducción de desigualdades, ciudades sostenibles, consumo responsable, clima, vida submarina, ecosistemas terrestres, paz e instituciones sólidas y alianzas.
+
+Para un TAI son especialmente transversales ODS 4 (educación y competencias digitales), 5 (igualdad), 9 (infraestructuras e innovación), 10 (inclusión), 12 (consumo responsable y residuos electrónicos), 13 (eficiencia energética) y 16 (instituciones eficaces, transparentes y responsables). La Agenda es marco de objetivos y políticas, no un sustituto de normas jurídicas concretas.
+
+## 9. Aplicación práctica y distinciones clave
+
+Supuesto: una funcionaria de carrera C1 ocupa un puesto de soporte de manera definitiva. Solicita un puesto en otra unidad de la AGE para el que reúne requisitos. Si participa en un concurso de provisión, se valora su mérito en relación con el puesto; no se vuelve a examinar para adquirir la condición de funcionaria. Si aspira a ingresar en otro cuerpo de subgrupo A2, ha de cumplir titulación y requisitos de promoción interna y superar el proceso selectivo correspondiente. Si recibe un nombramiento para desempeñar temporalmente un cargo de los enumerados en el art. 87, habrá de analizarse si procede servicios especiales.
+
+Un técnico interino nombrado para sustituir a una persona con reserva de puesto no adquiere por ese hecho una plaza permanente; el cese se produce al finalizar la causa que justificó el nombramiento. En contraste, el laboral fijo se vincula mediante contrato laboral. Las cuatro clases de empleado público no tienen idénticas reglas de selección, cese, carrera o disciplina.
+
+| Distinción frecuente | Criterio |
+|---|---|
+| OEP / RPT | La oferta planifica incorporación; la relación ordena puestos |
+| Carrera horizontal / vertical | Progresión sin cambiar necesariamente de puesto / ascenso mediante provisión |
+| Concurso / libre designación | Valoración reglada de méritos / idoneidad discrecional para puesto previsto |
+| Excedencia / suspensión | Situación administrativa por causas diversas / privación temporal de funciones |
+| Publicidad activa / acceso | Publicación sin solicitud / derecho a obtener información previa solicitud |
+
+En el trabajo diario, no confundir responsabilidad disciplinaria con otras responsabilidades. Una actuación indebida sobre datos, recursos públicos o sistemas puede tener consecuencias disciplinarias, patrimoniales, penales o de protección de datos según los hechos y las normas aplicables. La existencia de una incidencia técnica no determina por sí sola culpabilidad. Deben conservarse evidencias y respetarse procedimiento y garantías.
+
+## 10. Autoevaluación
+
+1. ¿La provisión mediante concurso equivale a oposición de ingreso? No.
+2. ¿Puede un funcionario acceder a expedientes ajenos por curiosidad? No, incumple deberes y finalidad.
+3. ¿Cuánto prescribe una falta grave? Dos años.
+4. ¿Qué silencio tiene el acceso a información pública? Desestimatorio.
+5. ¿Cuántos ODS hay? Diecisiete.
+
+**Fuentes:** [TREBEP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719); [Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887); [Ley 53/1984](https://www.boe.es/buscar/act.php?id=BOE-A-1985-151); [RDL 6/2023](https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758); [ONU, ODS](https://sdgs.un.org/goals).
