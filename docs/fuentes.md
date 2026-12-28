@@ -25,6 +25,15 @@ El bloque I es una redacción propia que sigue los nueve epígrafes del BOE y ci
 - I.8–I.9: Leyes 39 y 40/2015, ENS, ENI, catálogo CCN-STIC 800 y servicios compartidos.
 
 
+## Segunda edición del bloque I (28/12/2026)
+
+- I.1–I.2: Constitución consolidada tras la [reforma de mayo de 2026](https://www.boe.es/eli/es/ref/2026/05/19/(1)/dof), art. 69.3 (Formentera).
+- I.4: revisión del [TREBEP tras RDL 42/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24700), incluidos permisos de nacimiento y cuidado.
+- I.5: desarrollo de los seis ejes del [IV Plan de Igualdad AGE](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-22252).
+- I.6–I.9: ampliación de sistemas de confianza, derechos y obligaciones de datos, IA, procedimientos administrativos, ENS/ENI, catálogo actualizado CCN-STIC y servicios comunes.
+
+La cobertura ampliada sigue el programa oficial y las normas citadas. El material es una explicación propia, no una reproducción literal de normas ni un dictamen jurídico. Antes del examen, consultar versiones consolidadas y posibles cambios posteriores.
+
 ## Revisión del bloque II (28/12/2026)
 
 Los seis capítulos desarrollan los epígrafes del programa, con redacción original y referencias técnicas públicas al final de cada capítulo. La consulta de materiales gratuitos no autoriza a reproducir apuntes de terceros sin licencia comprobada; se emplean como contraste, no como copia.
