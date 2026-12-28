@@ -1,0 +1,29 @@
+site_name: TAI Libre
+site_description: Temario abierto para las oposiciones TAI de la AGE
+site_url: https://jossanmar9.github.io/oposiciones-tai/
+repo_url: https://github.com/jossanmar9/oposiciones-tai
+repo_name: jossanmar9/oposiciones-tai
+theme:
+  name: material
+  language: es
+  palette:
+    primary: indigo
+    accent: teal
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - tables
+  - pymdownx.superfences
+nav:
+  - Inicio: index.md
+  - "Bloque 1: Organización del Estado y Administración electrónica": bloque-01/index.md
+  - "Bloque 2: Tecnología básica": bloque-02/index.md
+  - "Bloque 3: Desarrollo de sistemas": bloque-03/index.md
+  - "Bloque 4: Sistemas y comunicaciones": bloque-04/index.md
+  - Resúmenes y esquemas: resumenes/index.md
+  - Test: test/index.md
+  - Supuestos prácticos: supuestos-practicos/index.md
+  - Fuentes y licencias: fuentes.md

@@ -1,0 +1,44 @@
+# TAI Libre
+
+Temario abierto y gratuito para preparar el ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (TAI, C1).
+
+**Convocatoria de referencia:** Resolución de 24 de noviembre de 2026, publicada en el BOE el 26 de noviembre, [anexo V, apartado 3](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
+
+## Estado del proyecto
+
+En preparación. El índice de los 34 temas está organizado; todavía no se han publicado los temas desarrollados ni los PDF finales.
+
+## Temario
+
+| Bloque | Temas | Material |
+| --- | ---: | --- |
+| 1. Organización del Estado y Administración electrónica | 9 | [Índice](docs/bloque-01/index.md) |
+| 2. Tecnología básica | 6 | [Índice](docs/bloque-02/index.md) |
+| 3. Desarrollo de sistemas | 9 | [Índice](docs/bloque-03/index.md) |
+| 4. Sistemas y comunicaciones | 10 | [Índice](docs/bloque-04/index.md) |
+| **Total** | **34** | |
+
+Cada tema tendrá desarrollo teórico, ejemplos, conceptos clave y referencias verificables. Se añadirán resúmenes, esquemas, preguntas razonadas y supuestos prácticos.
+
+## Formatos
+
+- Markdown: una fuente editable por tema.
+- Web: MkDocs Material, preparada para GitHub Pages.
+- PDF: cuatro volúmenes por bloques y un volumen unificado, con portada, índice y paginación. Consulta [la planificación de descargas](pdf/README.md).
+
+## Desarrollo local
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+mkdocs serve
+```
+
+Para construir la web: `mkdocs build --strict`. Para generar los PDF, consulta [las instrucciones](pdf/README.md).
+
+## Fuentes y licencia
+
+[Fuentes, atribuciones y cambios de convocatoria](docs/fuentes.md). El contenido original se distribuye bajo [CC BY-SA 4.0](LICENSE); los materiales de terceros conservan sus licencias y avisos. No se incorporarán materiales de academias sin permiso de redistribución.
+
+Material independiente, no oficial. Consulta siempre el BOE y el INAP.
