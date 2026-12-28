@@ -49,7 +49,18 @@ nav:
       - "Tema 7: Desarrollo web y lenguajes de marcado y script": bloque-03/tema-07.md
       - "Tema 8: Accesibilidad, usabilidad y desarrollo seguro": bloque-03/tema-08.md
       - "Tema 9: Repositorios, metodologías, integración continua, pruebas y control de versiones": bloque-03/tema-09.md
-  - "Bloque 4: Sistemas y comunicaciones": bloque-04/index.md
+  - "Bloque 4: Sistemas y comunicaciones":
+      - Índice: bloque-04/index.md
+      - "Tema 1: Administración y mantenimiento de sistemas operativos": bloque-04/tema-01.md
+      - "Tema 2: Bases de datos, almacenamiento, copias de seguridad y virtualización": bloque-04/tema-02.md
+      - "Tema 3: Correo electrónico, contenedores, microservicios y nube": bloque-04/tema-03.md
+      - "Tema 4: Administración, usuarios y monitorización de redes locales": bloque-04/tema-04.md
+      - "Tema 5: Seguridad de la información, criptografía, CPD e incidencias": bloque-04/tema-05.md
+      - "Tema 6: Comunicaciones, medios, conmutación y redes móviles": bloque-04/tema-06.md
+      - "Tema 7: Los modelos OSI y TCP/IP. Protocolos TCP/IP": bloque-04/tema-07.md
+      - "Tema 8: Internet, servicios, HTTP, HTTPS y SSL/TLS": bloque-04/tema-08.md
+      - "Tema 9: Seguridad en redes, seguridad perimetral, VPN y puestos de usuario": bloque-04/tema-09.md
+      - "Tema 10: Redes de área local, acceso al medio y dispositivos de interconexión": bloque-04/tema-10.md
   - Resúmenes y esquemas: resumenes/index.md
   - Test: test/index.md
   - Simulacros de examen: simulacros/index.md

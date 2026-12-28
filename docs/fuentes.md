@@ -75,3 +75,17 @@ Redacción original y cotejo de los nueve epígrafes del anexo V. Fuentes técni
 - III.9: Guía Scrum de 2020, Manifiesto Ágil, Git, documentación de integración continua e ISTQB.
 
 Se han comprobado quince consultas SQL sobre el conjunto didáctico con SQLite, y la sintaxis de once fragmentos Python. Los ejemplos específicos de PostgreSQL, Java, .NET y otros entornos no se han probado integralmente. Queda pendiente la revisión técnica independiente. La disponibilidad pública de los documentos técnicos no implica autorización de copia: las explicaciones, ejemplos y laboratorios son propios.
+
+## Revisión del bloque IV (28/12/2026)
+
+Redacción original de los diez temas con cotejo de los epígrafes del anexo V. Referencias al final de cada capítulo:
+
+- IV.1–IV.2: Microsoft Learn, documentación Linux, PostgreSQL, almacenamiento, virtualización y recuperación.
+- IV.3–IV.4: RFC de correo y DNS, NIST SP 800-145, Kubernetes, Docker, documentación técnica de redes y SNMP.
+- IV.5–IV.6: ENS, CCN-CERT, NIST, IEEE, ITU y 3GPP; ejercicios de criptografía, continuidad y comunicaciones.
+- IV.7–IV.8: RFC 9293, 8200, 4632, 9110–9114, 9846 (TLS 1.3, julio de 2026), IANA, CERN e Internet Society.
+- IV.9–IV.10: ENS, NIST SP 800-207, RFC 4301/4302/4303/7296 e IEEE 802.1, 802.3 y 802.11.
+
+El bloque incluye ejercicios de red, RPO/RTO, casos de administración y diagnóstico, y explicaciones independientes. No se ha reproducido texto de academias ni apuntes de terceros sin autorización. Se comprobó estructura, índice, cobertura y maquetación; los comandos y ejemplos no se han probado integralmente en todas las plataformas y sigue pendiente una revisión técnica independiente.
+
+El PDF unificado incluye los 34 capítulos de las fuentes Markdown, con índice único; no sustituye la consulta de fuentes oficiales ni el entrenamiento con exámenes.

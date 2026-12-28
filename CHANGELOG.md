@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## Bloque IV y edición unificada — 28/12/2026
+
+- Diez temas desarrollados: 34.953 palabras de fuentes Markdown y 89 páginas; administración de sistemas, almacenamiento, correo, contenedores, nube, LAN, seguridad, CPD, comunicaciones, TCP/IP, HTTP, TLS y VPN.
+- Casos de diagnóstico, ejercicios resueltos de direccionamiento, dimensionamiento, disponibilidad y redes, autoevaluación y referencias públicas. Ejemplos no probados integralmente en todos los entornos.
+- Portada, índice navegable, numeración y texto justificado. Comprobación de maquetación y enlaces del PDF.
+- Edición unificada de 382 páginas, construida a partir de los 34 capítulos originales: 155.769 palabras en las fuentes Markdown; las ediciones individuales suman 387 páginas.
+- Navegación MkDocs y descargas actualizadas. Revisión independiente y material de entrenamiento pendientes.
+
 ## Bloque III — 28/12/2026
 
 - Nueve temas desarrollados, 40.053 palabras de fuentes Markdown y 103 páginas en PDF.
