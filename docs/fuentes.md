@@ -25,6 +25,17 @@ El bloque I es una redacción propia que sigue los nueve epígrafes del BOE y ci
 - I.8–I.9: Leyes 39 y 40/2015, ENS, ENI, catálogo CCN-STIC 800 y servicios compartidos.
 
 
+## Revisión del bloque II (28/12/2026)
+
+Los seis capítulos desarrollan los epígrafes del programa, con redacción original y referencias técnicas públicas al final de cada capítulo. La consulta de materiales gratuitos no autoriza a reproducir apuntes de terceros sin licencia comprobada; se emplean como contraste, no como copia.
+
+- II.1: NIST, Unicode, Intel, UEFI Forum y NVM Express.
+- II.2: USB-IF, CUPS, Microsoft, IETF y W3C; incorporado equipamiento y conectividad de videoconferencia.
+- II.3–II.5: estructuras y algoritmos, sistemas operativos y SGBD, con referencias técnicas en los capítulos.
+- II.6: NIST AI RMF, normativa europea de IA, Microsoft (OLAP y modelo dimensional) y formación técnica pública de Google.
+
+La cobertura de epígrafes se ha comprobado; queda abierta una revisión técnica independiente de los detalles.
+
 ## Cambios que deben cubrirse
 
 | Tema | Ampliación a revisar |

@@ -30,7 +30,14 @@ nav:
       - "Tema 7: Protección de datos, derechos digitales y Reglamento europeo de IA": bloque-01/tema-07.md
       - "Tema 8: Procedimientos electrónicos, ENS, ENI y guías CCN-STIC 800": bloque-01/tema-08.md
       - "Tema 9: Sedes electrónicas, identificación y servicios comunes": bloque-01/tema-09.md
-  - "Bloque 2: Tecnología básica": bloque-02/index.md
+  - "Bloque 2: Tecnología básica":
+      - Índice: bloque-02/index.md
+      - "Tema 1: Informática básica y arquitectura de ordenadores": bloque-02/tema-01.md
+      - "Tema 2: Periféricos, impresión, almacenamiento y videoconferencia": bloque-02/tema-02.md
+      - "Tema 3: Estructuras de datos, ficheros, algoritmos y formatos": bloque-02/tema-03.md
+      - "Tema 4: Sistemas operativos: Windows, Unix, Linux y móviles": bloque-02/tema-04.md
+      - "Tema 5: SGBD relacionales, orientados a objetos y NoSQL": bloque-02/tema-05.md
+      - "Tema 6: Inteligencia artificial, inteligencia de negocio, OLTP y OLAP": bloque-02/tema-06.md
   - "Bloque 3: Desarrollo de sistemas": bloque-03/index.md
   - "Bloque 4: Sistemas y comunicaciones": bloque-04/index.md
   - Resúmenes y esquemas: resumenes/index.md

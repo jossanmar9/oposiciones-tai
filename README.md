@@ -6,14 +6,14 @@ Temario abierto y gratuito para preparar el ingreso libre en el Cuerpo de Técni
 
 ## Estado del proyecto
 
-Primera edición del bloque I publicada: 9 de 34 temas desarrollados. Los bloques II–IV y el PDF unificado siguen pendientes.
+Bloque II publicado como temario desarrollado (6 temas y 58 páginas). Bloque I disponible en primera edición, pendiente de ampliación. En total, 15 de 34 temas tienen material; los bloques III–IV y el PDF unificado siguen pendientes.
 
 ## Temario
 
 | Bloque | Temas | Material |
 | --- | ---: | --- |
 | 1. Organización del Estado y Administración electrónica | 9 | [Temario](docs/bloque-01/index.md) · [PDF](pdf/TAI_Bloque_01.pdf) |
-| 2. Tecnología básica | 6 | [Índice](docs/bloque-02/index.md) |
+| 2. Tecnología básica | 6 | [Temario](docs/bloque-02/index.md) · [PDF](pdf/TAI_Bloque_02.pdf) |
 | 3. Desarrollo de sistemas | 9 | [Índice](docs/bloque-03/index.md) |
 | 4. Sistemas y comunicaciones | 10 | [Índice](docs/bloque-04/index.md) |
 | **Total** | **34** | |

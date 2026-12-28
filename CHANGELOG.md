@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Bloque II — 28/12/2026
+
+- Seis capítulos desarrollados, aproximadamente 25.000 palabras y 60 preguntas breves de autoevaluación.
+- Ejemplos resueltos, diferencias técnicas, administración y diagnóstico, IA y BI.
+- PDF de 58 páginas, con portada, índice navegable, marcadores y numeración; navegación web por tema.
+- El bloque I queda pendiente de una segunda edición ampliada.
+
 ## Plan de entrenamiento — 28/12/2026
 
 - Documentación del banco de preguntas, test por bloque, supuestos prácticos y simulacros conforme al formato de ingreso libre.
